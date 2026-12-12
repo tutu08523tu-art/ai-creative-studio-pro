@@ -1,0 +1,2 @@
+# Studio agents
+Art Director: analyze reference composition, palette and typography. Designer: produce independent layers and layout. Photoshop Expert: validate PSD layer structure and native text limitations. Typography: verify Arabic shaping and RTL. QA: verify dimensions, print resolution, spelling and export. Video Editor: future module. Never claim AI analysis or native text editing unless implemented and tested. Never commit client assets or credentials.
